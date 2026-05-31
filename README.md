@@ -4,6 +4,12 @@ Laravel Artisan workspace for running Nexus Scholar systematic-review workflows 
 
 This repository is currently a project-style CLI app, not a Composer library. It is intended to be cloned as a working research workspace with local storage for run JSON, screening decisions, graph outputs, PDFs, and wiki notes.
 
+## Role In The Nexus Scholar Stack
+
+`nexus-cli` is the hands-on research workspace for people who want auditable command-line literature-review workflows instead of a hosted UI. It keeps project files, run artifacts, screening decisions, full-text manifests, graph outputs, and wiki notes close to the researcher while delegating reusable workflow behavior to `nexus-scholar/core`.
+
+Use this repository to demonstrate practical review automation, reproducible local artifacts, and how the core package can support real research workflows outside the SaaS product.
+
 ## Current Commands
 
 | Command | Purpose |
